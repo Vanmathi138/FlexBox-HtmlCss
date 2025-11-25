@@ -1,0 +1,88 @@
+<html lang="en">
+    <head></head>
+    <body>
+        <header class="headerContainer">HEADER - Sample Flexbox Example</header>
+        <div class="mainContainer">
+            <section class="mainContentItem">
+                <article>
+                    <h2>First article</h2>
+                    <p>"Kalki" can refer to the 10th avatar of the Hindu god Vishnu, who is prophesied to appear at the end of the Kali Yuga to restore righteousness. It can also refer to R. Krishnamurthy, an influential Tamil writer who used the pen name "Kalki," or to the epic science fiction film "Kalki 2898 AD". Additionally, Kalki is the name of an Indian fashion brand. </p>
+                </article>
+                <article>
+                    <h2>Second Article</h2>
+                    <p>Rajaraja I (Middle Tamil: Rājarāja Cōḻaṉ; Classical Sanskrit: Rājarāja Śōḷa; 3 November 947 – January/February 1014),[1][4] also known as Rajaraja the Great, was a Chola emperor who reigned from 985 to 1014. He was known for his conquests of southern India and the Anuradhapura kingdom of Sri Lanka, as well as increasing Chola influence across the Indian Ocean. Rajaraja's birth name is variously given as Arul Mozhi Varman</p>
+                </article>
+                <article>
+                    <h2>Third article</h2>
+                    <p>Rajaraja's empire encompassed vast territories, including regions of the Pandya country, the Chera country, and northern Sri Lanka. He also extended his influence over strategic islands such as Lakshadweep, Thiladhunmadulu atoll, and parts of the Maldives in the Indian Ocean. His conquests were not limited to the south; he also launched successful campaigns against the Western Gangas and the Western Chalukyas, extending Chola authority as far as the Tungabhadra River.</p>
+                    <p>Rajaraja I commissioned the construction of the Rajarajeshwaram Temple in the Chola capital of Thanjavur, revered as one of the most prominent examples of the medieval South Indian architectural style.[8] Additionally, during his reign, important Tamil literary works by poets such as Appar, Sambandar, and Sundarar were gathered and compiled into a single collection known as the Thirumurai. </p>
+                </article>
+            </section>
+            <sidebar class="sideBarItem sideBarLeftItem">Left Side Bar</sidebar>
+            <sidebar class="sideBarItem sideBarRightItem">Right Side Bar</sidebar>
+        </div>
+        <footer class="footerContainer">Footer</footer>
+        <script type = "text/javascript"></script>
+    </body>
+</html>
+
+<style>
+    body{
+        padding:2em;
+    }
+
+    .headerContainer{
+        display: flex;
+        flex-flow: column wrap;
+        align-content: center;
+        background: tomato;
+        font-weight: bold;
+        padding: 10px;
+    }
+    .footerContainer{
+        display: flex;
+        flex-flow: column wrap;
+        align-content: center;
+        background: lightgreen;
+        font-weight: bold;
+        padding: 10px;
+    }
+    .mainContainer{
+        display: flex;
+        flex-flow: row wrap;
+        font-weight: bold;
+        text-align: center;
+    }
+    .mainContentItem{
+        text-align: left;
+        background: deepskyblue;
+    }
+    article{
+        padding: 10px;
+        margin: 10px;
+        background: aqua;
+    }
+    .sideBarLeftItem{
+        background: gold;
+    }
+    .sideBarRightItem{
+        background: hotpink;
+    }
+
+    .sideBarItem{
+        flex: 1 0 0;
+        border: 0px solid green;
+    }
+    .mainContentItem{
+        flex: 3 0px;
+    }
+    .sideBarLeftItem{
+        order: 1;
+    }
+    .mainContentItem{
+        order: 2;
+    }
+    .sideBarRightItem{
+        order: 3;
+    }
+</style>
